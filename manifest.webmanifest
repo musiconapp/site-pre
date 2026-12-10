@@ -2,7 +2,7 @@
     "id": "/",
     "name": "MusicOn (pre)",
     "short_name": "MusicOn (pre)",
-    "description": "Plays the MP3s in your Dropbox, in the folders you already made.",
+    "description": "Supports tracks from Dropbox, radio stations and YouTube videos.",
     "start_url": "/my/",
     "scope": "/",
     "display": "standalone",
